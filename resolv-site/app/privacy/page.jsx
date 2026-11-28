@@ -42,7 +42,7 @@ export default function PrivacyPage() {
           <hr className="privacy-divider" />
 
           <h2>Google Workspace Limited Use commitment</h2>
-          <p><strong>tResolv&apos;s use of information received from Google Workspace APIs will adhere to the Google Workspace API User Data and Developer Policy, including the Limited Use requirements.</strong></p>
+          <p><strong>The use of raw or derived user data received from Workspace APIs will adhere to the Google User Data Policy, including the Limited Use requirements.</strong></p>
           <p>We use Google Workspace API data only to provide the user-facing email-support features the merchant has chosen to connect. We do not sell Google Workspace data, use it for advertising, or use raw or derived Google Workspace API data to create, train, or improve generalized or foundational AI/ML models. Where message content is processed by an AI service to generate a support reply, that processing is for the specific support feature requested by the merchant, not for model training.</p>
           <p>Access to support content is restricted to authenticated, tenant-scoped product workflows and authorised operational access needed to operate, secure, troubleshoot, or support the service, or to respond to a merchant&apos;s specific request or a legal obligation. We do not expose one merchant&apos;s ticket history to another merchant&apos;s account.</p>
 
