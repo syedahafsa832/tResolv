@@ -3,7 +3,7 @@ import { buildMetadata } from '@/lib/seo';
 
 export const metadata = buildMetadata({
   title: 'Security | tResolv',
-  description: 'How tResolv protects merchant and customer data: encryption, authentication, tenant isolation, and the third-party services we rely on.',
+  description: 'How tResolv protects merchant and customer data: credential encryption, HTTPS, authentication, tenant isolation, and service providers.',
   path: '/security',
 });
 
@@ -17,58 +17,51 @@ export default function SecurityPage() {
 
       <div className="privacy-body">
         <div className="privacy-content">
-          <p>tResolv handles sensitive data, your Shopify credentials, your Gmail inbox, your customers&apos; order details, so we&apos;ve built the platform around a few concrete security practices. This page describes what&apos;s actually implemented today, not a compliance checklist. We&apos;re a small team and don&apos;t hold formal certifications like SOC 2 or ISO 27001 yet.</p>
+          <p>tResolv handles integration credentials, support messages, and customer order details. This page describes safeguards implemented in the product today. tResolv does not currently claim SOC 2 or ISO 27001 certification.</p>
 
           <hr className="privacy-divider" />
 
           <h2>Encryption</h2>
-          <p>Sensitive credentials, including your Shopify access token, are encrypted at rest using <strong>AES-256-GCM</strong> before they&apos;re stored. All traffic between your browser, our dashboard, and our backend is encrypted in transit over HTTPS.</p>
+          <p>Google OAuth tokens and Shopify access tokens are encrypted by the backend using <strong>AES-256-GCM</strong> before they are stored in the application database. The encryption key is held in server-side environment configuration and is not sent to the browser. Each new encryption operation uses a fresh random nonce.</p>
+          <p>Traffic between the browser, dashboard, backend, Cloudflare inbound-email Worker, and database APIs is transmitted over HTTPS/TLS.</p>
 
           <hr className="privacy-divider" />
 
-          <h2>Authentication</h2>
-          <p>Dashboard access is protected by <strong>JWT-based authentication</strong>. Account passwords are never stored in plain text, they&apos;re hashed with <strong>bcrypt</strong>, a one-way hashing algorithm designed specifically to resist brute-force attacks.</p>
+          <h2>Authentication and access control</h2>
+          <p>Dashboard and API requests require authentication. Brand-scoped API routes verify that the authenticated tenant owns the requested brand before returning or changing brand data. Secret integration-token fields are excluded from normal dashboard brand responses.</p>
 
           <hr className="privacy-divider" />
 
           <h2>Tenant isolation</h2>
-          <p>tResolv is multi-tenant: every merchant&apos;s tickets, orders, and knowledge base are scoped to their own account at the database level. One merchant&apos;s data is never visible to another, and this boundary is enforced on every request, not just in the dashboard UI.</p>
+          <p>tResolv is a multi-tenant service. Tickets, orders, knowledge-base records, and support settings are scoped to the owning brand. Server-side authorization checks are applied to brand-scoped operations so one merchant cannot use their account to retrieve another merchant&apos;s records.</p>
 
           <hr className="privacy-divider" />
 
-          <h2>Audit logs</h2>
-          <p>Financial actions, refunds and order cancellations, are recorded in an append-only audit log: who took the action, when, and the result. These records can&apos;t be edited or deleted after the fact.</p>
+          <h2>Audit and operational controls</h2>
+          <p>Financial actions such as refunds and cancellations are recorded with their action history and outcome. The service also uses authentication, permission checks, rate limits, and operational logs to help detect and investigate errors or misuse.</p>
 
           <hr className="privacy-divider" />
 
-          <h2>Rate limiting</h2>
-          <p>API endpoints, particularly ones that trigger financial actions or send messages, are rate-limited to prevent abuse and reduce the impact of a compromised account or runaway integration.</p>
+          <h2>Google integration permissions</h2>
+          <p>The current Gmail sending connection requests the <code>gmail.send</code> scope, which is used to send replies and does not provide inbox-reading permission. Incoming support messages in the current setup arrive through a merchant-configured forwarding address. Some existing accounts may still use the legacy <code>gmail.modify</code> inbox-sync connection to fetch support messages and mark processed messages as read. See the <a href="/privacy">Privacy Policy</a> for the full description of these flows and our Google Workspace Limited Use commitment.</p>
 
           <hr className="privacy-divider" />
 
-          <h2>Data handling</h2>
-          <p>We collect only what&apos;s needed to run the service: your account details, the Shopify order data required to answer customer questions, and the support emails in your connected inbox. Email content is automatically deleted after 90 days. We don&apos;t sell data, and we don&apos;t use merchant or customer data to train AI models. See our <a href="/privacy">Privacy Policy</a> for the full detail.</p>
+          <h2>Data storage and retention</h2>
+          <p>Support messages and ticket history are stored in the application database so merchants can review customer conversations. The production Supabase project is hosted in Singapore (ap-southeast-1), and the current Render backend service is hosted in Ohio, United States. tResolv does not currently run an automatic 90-day deletion of ticket content. Merchants can request deletion through <a href="mailto:hello@tresolv.online">hello@tresolv.online</a>; see the <a href="/privacy">Privacy Policy</a> for the retention and deletion process.</p>
 
           <hr className="privacy-divider" />
 
-          <h2>Third-party services we use</h2>
-          <p>We rely on a small number of established providers to run tResolv, each scoped to only the access it needs:</p>
-          <ul className="provider-list">
-            <li><strong>Mistral AI</strong> (France, EU), powers our AI replies</li>
-            <li><strong>Supabase</strong> (EU region), stores account and ticket data</li>
-            <li><strong>Google Gmail API</strong>, reads and sends emails via your connected account</li>
-            <li><strong>Render.com</strong>, hosts our backend</li>
-            <li><strong>Vercel</strong>, hosts our dashboard and website</li>
-          </ul>
-          <p>None of these providers are permitted to use your data for their own purposes.</p>
+          <h2>Service providers</h2>
+          <p>tResolv relies on Google, Cloudflare, Supabase, Render, Vercel, Shopify, and configured AI inference providers (which may include Mistral AI, OpenRouter, Groq, Cloudflare Workers AI, and DeepSeek) to deliver the product. See the <a href="/privacy">Privacy Policy</a> for the categories of information each service receives.</p>
 
           <hr className="privacy-divider" />
 
           <h2>Reporting a concern</h2>
-          <p>If you believe you&apos;ve found a security issue, please email us, we take these reports seriously and will respond promptly.</p>
+          <p>If you believe you have found a security issue or unauthorised access to tResolv data, please contact <a href="mailto:hello@tresolv.online">hello@tresolv.online</a>.</p>
 
           <div className="privacy-contact">
-            <strong>Questions?</strong> Email us at <a href="mailto:hello@tresolv.online">hello@tresolv.online</a>
+            <strong>Security and privacy questions</strong> Email <a href="mailto:hello@tresolv.online">hello@tresolv.online</a>.
           </div>
         </div>
       </div>
