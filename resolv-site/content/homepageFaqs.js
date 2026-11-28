@@ -31,11 +31,11 @@ export const faqs = [
   },
   {
     q: "Are my customer emails stored on tResolv's servers?",
-    a: "Yes. When a merchant enables email support, the selected support messages are delivered to tResolv through the merchant's forwarding setup (or, for some existing accounts, the legacy inbox-sync connection). We store message content and related details as ticket history so the merchant can review and continue the conversation. This is described in our Privacy Policy.",
+    a: "Yes. When a merchant enables email support, selected messages are delivered to tResolv through the merchant's forwarding setup. We store message content and related details as ticket history so the merchant can review and continue the conversation. Resolved or closed email cases are scheduled for content deletion within 90 days after resolution; open or escalated cases remain until resolved. This is described in our Privacy Policy.",
   },
   {
     q: 'How does the Gmail connection work?',
-    a: "For the current setup, the merchant forwards selected support emails to a unique tResolv address, then connects Gmail with send-only permission so tResolv can send replies. The send-only permission does not let tResolv read the Gmail inbox. Some existing accounts may still use the older inbox-sync connection. See our Privacy Policy for details.",
+    a: "The merchant forwards selected support emails to a unique tResolv address, then connects Gmail with send-only permission so tResolv can send replies. The send-only permission does not let tResolv read the Gmail inbox. tResolv no longer supports the old inbox-sync connection. See our Privacy Policy for details.",
   },
   {
     q: 'How long does setup take?',
