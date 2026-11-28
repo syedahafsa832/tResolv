@@ -44,7 +44,7 @@ export default function SecurityPage() {
           <hr className="privacy-divider" />
 
           <h2>Google integration permissions</h2>
-          <p>The current Gmail API connection requests <code>gmail.send</code> only. It sends support replies and does not provide inbox-reading or message-modification permission. Incoming support messages arrive through a merchant-configured forwarding address; the previous <code>gmail.modify</code> inbox-sync connection has been retired. See the <a href="/privacy">Privacy Policy</a> for the full description of these flows and our Google Workspace Limited Use commitment.</p>
+          <p>The current Gmail API connection requests <code>gmail.send</code> only. It sends support replies and does not provide inbox-reading or message-modification permission. Incoming support messages arrive through a merchant-configured forwarding address; the previous inbox-sync integration has been retired. See the <a href="/privacy">Privacy Policy</a> for the full description of these flows and our Google Workspace Limited Use commitment.</p>
 
           <hr className="privacy-divider" />
 
