@@ -66,7 +66,7 @@ export default function PrivacyPage() {
           <p>tResolv does not use raw or derived Google Workspace API data to train, fine-tune, or improve generalized AI models. We have disabled Mistral&apos;s API <em>Anonymous improvement data</em> setting for the Mistral organisations used by tResolv. Mistral&apos;s training opt-out is separate from its optional Zero Data Retention (ZDR) feature. AI providers may still retain limited request data for service operation, security, or abuse prevention according to their own terms and settings. For example, Groq documents that inference inputs and outputs may be retained for up to 30 days for reliability or abuse monitoring unless ZDR is enabled. We do not claim that every AI provider has zero retention.</p>
           <p>Other service providers help operate tResolv:</p>
           <ul className="provider-list">
-            <li><strong>Google</strong> — account authentication and Gmail API sending (and legacy inbox sync for accounts that still use it)</li>
+            <li><strong>Google</strong> — account authentication and Gmail API sending only</li>
             <li><strong>Cloudflare</strong> — inbound email routing and the Worker that securely passes forwarded messages to tResolv</li>
             <li><strong>Supabase</strong> — account authentication and the application database; our production project is hosted in the Singapore region (ap-southeast-1)</li>
             <li><strong>Render</strong> — backend hosting; our current backend service is hosted in Ohio, United States</li>
