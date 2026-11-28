@@ -44,17 +44,17 @@ export default function SecurityPage() {
           <hr className="privacy-divider" />
 
           <h2>Google integration permissions</h2>
-          <p>The current Gmail sending connection requests the <code>gmail.send</code> scope, which is used to send replies and does not provide inbox-reading permission. Incoming support messages in the current setup arrive through a merchant-configured forwarding address. Some existing accounts may still use the legacy <code>gmail.modify</code> inbox-sync connection to fetch support messages and mark processed messages as read. See the <a href="/privacy">Privacy Policy</a> for the full description of these flows and our Google Workspace Limited Use commitment.</p>
+          <p>The current Gmail API connection requests <code>gmail.send</code> only. It sends support replies and does not provide inbox-reading or message-modification permission. Incoming support messages arrive through a merchant-configured forwarding address; the previous <code>gmail.modify</code> inbox-sync connection has been retired. See the <a href="/privacy">Privacy Policy</a> for the full description of these flows and our Google Workspace Limited Use commitment.</p>
 
           <hr className="privacy-divider" />
 
           <h2>Data storage and retention</h2>
-          <p>Support messages and ticket history are stored in the application database so merchants can review customer conversations. The production Supabase project is hosted in Singapore (ap-southeast-1), and the current Render backend service is hosted in Ohio, United States. tResolv does not currently run an automatic 90-day deletion of ticket content. Merchants can request deletion through <a href="mailto:hello@tresolv.online">hello@tresolv.online</a>; see the <a href="/privacy">Privacy Policy</a> for the retention and deletion process.</p>
+          <p>Support messages and ticket history are stored in the application database so merchants can review customer conversations. Once an email-support case is actually resolved or closed, its ticket content and related AI conversation records are scheduled for deletion no later than 90 days after resolution; open, escalated, and human-review cases remain until resolved. The production Supabase project is hosted in Singapore (ap-southeast-1), and the current Render backend service is hosted in Ohio, United States. See the <a href="/privacy">Privacy Policy</a> for the full retention and deletion process.</p>
 
           <hr className="privacy-divider" />
 
           <h2>Service providers</h2>
-          <p>tResolv relies on Google, Cloudflare, Supabase, Render, Vercel, Shopify, and configured AI inference providers (which may include Mistral AI, OpenRouter, Groq, Cloudflare Workers AI, and DeepSeek) to deliver the product. See the <a href="/privacy">Privacy Policy</a> for the categories of information each service receives.</p>
+          <p>tResolv relies on Google, Cloudflare, Supabase, Render, Vercel, Shopify, and configured AI inference providers. For email and Google Workspace-derived content, the current providers are Cloudflare Workers AI, Mistral AI, and Groq. DeepSeek is restricted to certain non-email chat fallback traffic; OpenRouter is not used. See the <a href="/privacy">Privacy Policy</a> for the categories of information each service receives.</p>
 
           <hr className="privacy-divider" />
 
