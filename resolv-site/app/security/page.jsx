@@ -23,7 +23,8 @@ export default function SecurityPage() {
 
           <h2>Encryption</h2>
           <p>Google OAuth tokens and Shopify access tokens are encrypted by the backend using <strong>AES-256-GCM</strong> before they are stored in the application database. The encryption key is held in server-side environment configuration and is not sent to the browser. Each new encryption operation uses a fresh random nonce.</p>
-          <p>Traffic between the browser, dashboard, backend, Cloudflare inbound-email Worker, and database APIs is transmitted over HTTPS/TLS.</p>
+          <p>Support-ticket and account data stored in the managed Supabase database, including its backups, is encrypted at rest by Supabase using <strong>AES-256</strong>. This platform-level encryption is separate from the application-level encryption applied to integration credentials.</p>
+          <p>Traffic between the browser, dashboard, backend, Cloudflare inbound-email Worker, and database APIs is transmitted over HTTPS/TLS. Supabase project APIs support TLS 1.2 and TLS 1.3.</p>
 
           <hr className="privacy-divider" />
 
