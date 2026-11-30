@@ -49,7 +49,7 @@ export default function SecurityPage() {
           <hr className="privacy-divider" />
 
           <h2>Data storage and retention</h2>
-          <p>Support messages and ticket history are stored in the application database so merchants can review customer conversations. Once an email-support case is actually resolved or closed, its ticket content and related AI conversation records are scheduled for deletion no later than 90 days after resolution; open, escalated, and human-review cases remain until resolved. The production Supabase project is hosted in Singapore (ap-southeast-1), and the current Render backend service is hosted in Ohio, United States. See the <a href="/privacy">Privacy Policy</a> for the full retention and deletion process.</p>
+          <p>Support messages and ticket history are stored in the application database so merchants can review customer conversations. Once an email-support case is actually resolved or closed, its ticket content and related AI conversation records are scheduled for deletion no later than 90 days after resolution; open, escalated, and human-review cases remain until resolved. Minimal action and financial audit metadata may be retained separately after ticket content is deleted. Customer and order details, message content, AI reasoning, detailed results and error messages, approver contact details, and IP addresses are scrubbed from those records. The production Supabase project is hosted in Singapore (ap-southeast-1), and the current Render backend service is hosted in Ohio, United States. See the <a href="/privacy">Privacy Policy</a> for the full retention and deletion process.</p>
 
           <hr className="privacy-divider" />
 
