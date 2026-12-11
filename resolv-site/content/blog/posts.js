@@ -135,7 +135,7 @@ export const posts = [
       { type: 'h2', id: 'what-to-evaluate', text: 'What should you evaluate in an AI customer support tool?' },
       { type: 'p', text: 'Most comparisons focus on a feature checklist. A more useful evaluation looks at four things: how the tool connects to your existing inbox, whether it understands your live Shopify data, how it handles financial actions, and how transparent its resolution numbers are.' },
       { type: 'h2', id: 'inbox-fit', text: '1. Does it work with the inbox you already use?' },
-      { type: 'p', text: 'Some tools require migrating to a new helpdesk interface. Others, like tResolv, connect directly to the Gmail address you already use for support, so there\'s no change to what your customers see.' },
+      { type: 'p', text: 'Some tools require migrating to a new helpdesk interface. Others, like tResolv, use forwarding from the support address you already use, so there\'s no change to what your customers see.' },
       { type: 'h2', id: 'order-awareness', text: '2. Does it check live order data, or just answer generically?' },
       { type: 'p', text: 'A tool that grounds every reply in the order\'s current Shopify state will avoid the class of mistake that makes AI support feel careless, like offering to cancel an order that already shipped.' },
       { type: 'h2', id: 'financial-governance', text: '3. How does it handle refunds and cancellations?' },
@@ -215,7 +215,7 @@ export const posts = [
     intro: 'AI automation for Shopify stores means something specific in a support context: reading email, checking real order data, and resolving the repetitive part, while keeping financial decisions with a person.',
     blocks: [
       { type: 'h2', id: 'what-automation-means-here', text: 'What does AI automation mean for Shopify customer support?' },
-      { type: 'p', text: 'In the context of Shopify customer support, AI automation means an inbox that reads incoming email, classifies it, checks the relevant order in Shopify, and either replies or stages an action, without requiring a human to do that lookup manually.' },
+      { type: 'p', text: 'In the context of Shopify customer support, AI automation means receiving support emails through a configured forwarding rule, classifying each message, checking the relevant order in Shopify, and preparing a reply or staging an action, without requiring a human to do that lookup manually.' },
       { type: 'h2', id: 'the-building-blocks', text: 'The building blocks of a working system' },
       { type: 'ul', items: [
         'Inbox connection, reading email where your customers already write in, typically Gmail',
