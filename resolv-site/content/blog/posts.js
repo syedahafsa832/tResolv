@@ -29,7 +29,7 @@ export const posts = [
       { type: 'h3', id: 'what-stays-with-humans', text: 'What should an AI support agent leave to a human?' },
       { type: 'p', text: 'Anything involving real judgment, a disputed charge, an angry customer, an edge case your policy doesn\'t clearly cover, is better handled by a person. A well-designed AI agent recognizes low-confidence situations and escalates rather than guessing.' },
       { type: 'h2', id: 'resolv-approach', text: 'How tResolv approaches this' },
-      { type: 'p', text: 'tResolv is built specifically as an AI customer support employee for Shopify brands: it reads your Gmail inbox, checks the live Shopify order before replying, and stages any refund, cancellation, or address change for your one-tap approval rather than executing it automatically.' },
+      { type: 'p', text: 'tResolv is built specifically as an AI customer support employee for Shopify brands: it receives forwarded support emails, checks the live Shopify order before preparing a reply, and stages any refund, cancellation, or address change for your one-tap approval rather than executing it automatically.' },
     ],
     faqs: [
       { q: 'Is an AI customer support agent the same as a chatbot?', a: 'Not quite. A chatbot typically follows a fixed decision tree. An AI agent understands open-ended language and grounds its response in live data, like an order\'s current status.' },
@@ -112,7 +112,7 @@ export const posts = [
       { type: 'p', text: 'The clearest signal of whether automation is working is a resolution rate measured against actual customer traffic, not a lab demo, and a record of zero unauthorized financial actions, since that\'s the failure mode brands worry about most.' },
     ],
     faqs: [
-      { q: 'Do I need developer help to automate Shopify support?', a: 'Tools built specifically for this, like tResolv, are designed for a no-code setup, connecting Gmail and Shopify typically takes under 10 minutes.' },
+      { q: 'Do I need developer help to automate Shopify support?', a: 'Tools built specifically for this, like tResolv, are designed for a no-code setup: configure support email forwarding, connect Gmail separately for send-only replies, and connect Shopify.' },
       { q: 'What if my brand has unusual return policies?', a: 'Automation should be checked against your store\'s actual configured policy, not a generic assumption, this is a configuration step worth verifying before going live.' },
       { q: 'Is it safe to automate refunds?', a: 'The safer pattern is automating the draft and eligibility check, then staging the refund itself for human approval, not letting the system execute refunds unattended.' },
     ],
@@ -229,7 +229,7 @@ export const posts = [
       { type: 'h3', id: 'quarantine', text: 'Filtering out what shouldn\'t reach the AI at all' },
       { type: 'p', text: 'A meaningful part of automation is what gets filtered before the AI even sees it, promotional email, automated notifications, and email-loop risks should be quarantined so they don\'t distort resolution numbers or waste AI drafting effort.' },
       { type: 'h2', id: 'getting-started', text: 'How do you get started with AI support automation?' },
-      { type: 'p', text: 'For most Shopify brands, getting started means connecting Gmail and Shopify, setting a confidence threshold, and reviewing the first batch of AI-drafted replies before turning on full autopilot for routine requests.' },
+      { type: 'p', text: 'For most Shopify brands, getting started means configuring support email forwarding, connecting Gmail separately for send-only replies, connecting Shopify, and reviewing the first batch of AI-drafted replies before turning on full autopilot for routine requests.' },
     ],
     faqs: [
       { q: 'Is AI automation only for large Shopify stores?', a: 'No, the repetitive-ticket pattern (order status, refunds, cancellations) exists at any order volume, and small teams often benefit the most from automating it.' },
