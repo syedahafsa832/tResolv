@@ -62,7 +62,7 @@ export const page = {
       { icon: 'package', title: 'Order state awareness', body: 'Checks fulfillment and refund status before replying, so it never contradicts what already happened to an order.', note: 'No duplicate actions' },
       { icon: 'refund', title: 'Refund and cancellation actions', body: 'Stages refunds, cancellations, and address changes directly against the Shopify order for your approval.', note: 'Always requires your tap' },
       { icon: 'layers', title: 'Chat widget', body: 'A floating AI chat bubble on your storefront answers order, refund, and shipping questions live, grounded in the same Shopify data as email.', note: 'Same guardrails as email' },
-      { icon: 'mail', title: 'Gmail native', body: 'Connects via Google OAuth and processes email inside Google\'s infrastructure, nothing is copied to tResolv\'s servers.', note: 'Forwarded messages are stored as ticket history' },
+      { icon: 'mail', title: 'Gmail native', body: 'Incoming support messages arrive through merchant-configured forwarding. A separate Gmail OAuth connection uses send-only access to send replies.', note: 'Forwarded messages are stored as ticket history' },
     ],
   },
   useCases: {
