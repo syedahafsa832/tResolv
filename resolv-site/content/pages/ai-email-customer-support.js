@@ -3,7 +3,7 @@ export const page = {
   seo: {
     title: 'AI Email Customer Support | tResolv',
     description:
-      'tResolv reads and replies to customer support email directly inside Gmail, processed inside Google\'s infrastructure, never copied to tResolv\'s servers.',
+      'tResolv receives forwarded customer support emails, stores ticket history securely, and sends replies through a separate Gmail connection with send-only access.',
     keywords: 'AI email customer support, AI email support, AI email responder',
   },
   hero: {
