@@ -75,8 +75,8 @@ export const page = {
     ],
   },
   faqs: [
-    { q: 'How is this different from a live chat widget?', a: 'tResolv works inside your email inbox, where most ecommerce support actually happens, rather than only inside an on-site chat widget.' },
-    { q: 'Does it require a developer to set up?', a: 'No. Connecting Gmail and Shopify takes about 10 minutes and requires no code.' },
+    { q: 'How is this different from a live chat widget?', a: 'tResolv receives support emails through merchant-configured forwarding and also supports an on-site chat widget.' },
+    { q: 'Does it require a developer to set up?', a: 'No. Set up email forwarding, connect Gmail separately for send-only replies, and connect your Shopify store. No code is required.' },
     { q: 'Can I control how aggressive the automation is?', a: 'Yes. The confidence threshold is yours to set, and financial actions always require approval regardless of that setting.' },
     { q: 'What ecommerce platforms does this work with?', a: 'tResolv is built specifically for Shopify and does not currently support other ecommerce platforms.' },
   ],

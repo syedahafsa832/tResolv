@@ -16,7 +16,7 @@ import { faqs as homepageFaqs } from '@/content/homepageFaqs';
 export const metadata = buildMetadata({
   title: 'tResolv | AI Support Employee for Shopify Brands',
   description:
-    'tResolv reads your inbox, handles storefront live chat, and resolves routine support tickets. Every refund and cancellation requires your one-tap approval.',
+    'tResolv receives customer support emails through merchant-configured forwarding, prepares replies using Shopify order context, and sends approved replies through a separate Gmail connection with send-only access. Financial actions require merchant approval.',
   path: '/',
 });
 

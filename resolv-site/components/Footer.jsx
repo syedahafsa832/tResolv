@@ -25,7 +25,7 @@ export default function Footer() {
               <span className="logo-t">t</span>Resolv
             </div>
             <p className="footer-tagline">
-              The AI support employee for Shopify brands. tResolv handles your inbox so you can focus on your business.
+              The AI support employee for Shopify brands. tResolv handles forwarded support email and storefront chat so you can focus on your business.
             </p>
           </div>
           <div className="footer-cols">

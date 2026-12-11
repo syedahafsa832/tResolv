@@ -3,23 +3,23 @@ export const page = {
   seo: {
     title: 'AI Email Customer Support | tResolv',
     description:
-      'tResolv reads and replies to customer support email directly inside Gmail, processed inside Google\'s infrastructure, never copied to tResolv\'s servers.',
+      'tResolv receives forwarded customer support emails, stores ticket history securely, and sends replies through a separate Gmail connection with send-only access.',
     keywords: 'AI email customer support, AI email support, AI email responder',
   },
   hero: {
     eyebrow: 'AI Email Support',
     title: 'AI support that lives',
-    titleAccent: 'inside your inbox.',
-    descriptor: 'AI email customer support for Shopify stores, working inside the Gmail inbox you already use.',
-    sub: 'No new inbox to check, no widget to install. tResolv connects to the Gmail address you already use for support and starts drafting replies from there.',
-    secondaryLabel: 'Your emails never leave Google.',
+    titleAccent: 'through email forwarding.',
+    descriptor: 'AI email customer support for Shopify stores, using merchant-configured forwarding and a separate Gmail send-only connection.',
+    sub: 'No new customer-facing email address is needed. Configure forwarding from your existing support address so tResolv can create tickets and prepare replies for review.',
+    secondaryLabel: 'Forwarded email content is securely stored as ticket history.',
   },
   answer: {
     id: 'answer',
     eyebrow: 'Short answer',
     title: 'How does tResolv handle customer support email?',
     paragraphs: [
-      'tResolv connects to the Gmail address you already use for support. It reads incoming emails, filters out spam and automated mail, matches order-related requests to the Shopify order, and drafts a reply based on the live order.',
+      'tResolv receives customer support messages through your configured forwarding address, filters and classifies them, matches order-related requests to Shopify data, and prepares a reply based on the live order.',
       'Replies send automatically only in Autopilot mode above your confidence threshold. Refunds, cancellations, and address changes always wait for your approval. Emails are processed inside Google\'s infrastructure and are not stored on tResolv\'s servers.',
     ],
   },
@@ -36,29 +36,29 @@ export const page = {
     id: 'solution',
     alt: true,
     eyebrow: 'The solution',
-    title: 'tResolv works with the inbox you already have.',
+    title: 'tResolv works with your existing support email address.',
     paragraphs: [
-      'tResolv connects to your existing Gmail address with one OAuth click. There is no migration, no new customer-facing portal, and no change to the email address your customers already use.',
+      'Configure your existing support mailbox to forward customer messages to tResolv. Customers continue using the same support email address; a separate Gmail OAuth connection is used only to send replies.',
       'Emails are processed inside Google\'s own infrastructure via the Gmail API, nothing is copied to or stored on tResolv\'s servers.',
     ],
     checks: [
-      { label: 'No inbox migration:', detail: 'connects to the Gmail address you already use for support.' },
-      { label: 'Google-native processing:', detail: 'emails are never copied to or stored on tResolv\'s servers.' },
+      { label: 'No inbox migration:', detail: 'uses your existing support address through forwarding; Gmail OAuth is used separately for sending replies.' },
+      { label: 'Forwarded email intake:', detail: 'emails are never copied to or stored on tResolv\'s servers.' },
       { label: 'Confidence-scored drafts:', detail: 'every reply shows how sure the AI is before it sends.' },
     ],
   },
   steps: {
     title: 'What happens when a customer emails your support address?',
     steps: [
-      { num: '01', title: 'Connect Gmail', body: 'One Google OAuth click. tResolv starts reading new mail immediately, no forwarding rules or migration.' },
+      { num: '01', title: 'Connect Gmail', body: 'Set up a forwarding rule from your existing support mailbox to the unique address provided by tResolv.' },
       { num: '02', title: 'AI classifies and drafts', body: 'Each email is classified, checked against your Shopify order data if relevant, and drafted with a confidence score.' },
       { num: '03', title: 'Send automatically or review', body: 'High-confidence, non-financial replies send on their own. Everything else queues for your review.' },
     ],
   },
   features: {
-    title: 'Built around Gmail, not a separate inbox',
+    title: 'Built around your existing support email',
     features: [
-      { icon: 'mail', title: 'Gmail native', body: 'Connects via Google OAuth and reads mail using the Gmail API directly, no forwarding, no separate mailbox.', note: 'Emails never leave Google' },
+      { icon: 'mail', title: 'Gmail native', body: 'Incoming messages arrive through merchant-configured forwarding. Gmail OAuth is separate and used only to send replies.', note: 'Forwarded messages become ticket history' },
       { icon: 'quarantine', title: 'Smart quarantine', body: 'Promotional email, automated notifications, and loop-risk messages are filtered out before the AI ever sees them.', note: 'Keeps your inbox and metrics clean' },
       { icon: 'gauge', title: 'Confidence scoring', body: 'Every draft carries a visible confidence score, so you always know how sure the AI is before it sends.', note: 'You set the threshold' },
       { icon: 'shield', title: 'Approval-gated actions', body: 'Refunds, cancellations, and address changes are staged in an approval queue, not sent automatically.', note: 'Zero unauthorized financial actions' },
@@ -76,8 +76,8 @@ export const page = {
     ],
   },
   faqs: [
-    { q: 'Do I need to change my support email address?', a: 'No. tResolv connects to the Gmail address you already use, customers keep emailing the same address.' },
-    { q: 'Are customer emails stored on tResolv\'s servers?', a: "No. tResolv processes email inside Google's infrastructure using the Gmail API. Emails are never copied to or stored on tResolv's servers." },
+    { q: 'Do I need to change my support email address?', a: 'No. Customers keep emailing your existing support address; you configure that mailbox to forward messages to tResolv.' },
+    { q: 'Are customer emails stored on tResolv\'s servers?', a: "Yes. Forwarded customer messages are stored as ticket history so your team can review conversations. See the Privacy Policy for security controls and retention details." },
     { q: 'What happens to spam or newsletter mail sent to my support address?', a: 'It is filtered out by quarantine before the AI drafts anything, so it never affects your resolution numbers.' },
     { q: 'Can I still see and reply to email manually?', a: 'Yes. You can take over any conversation at any time, and the AI pauses on that thread until you release it back.' },
   ],
@@ -90,7 +90,7 @@ export const page = {
     { href: '/ai-refund-automation', label: 'AI Refund Automation' },
   ],
   cta: {
-    title: 'Let tResolv handle your inbox.',
+    title: 'Let tResolv handle forwarded support email.',
     sub: 'Start your 14-day free trial. No credit card required.',
   },
 };
