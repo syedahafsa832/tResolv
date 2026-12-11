@@ -19,7 +19,7 @@ export const metadata = {
   metadataBase: new URL(SITE.url),
   title: 'tResolv | AI Support Employee for Shopify Brands',
   description:
-    'tResolv reads your inbox, drafts replies, and resolves routine customer support emails automatically. Every financial action requires your approval.',
+    'tResolv receives selected customer support emails through merchant-configured forwarding, prepares replies using Shopify order context, and sends them through a separate Gmail connection with send-only access. Financial actions require merchant approval.',
   icons: {
     icon: [
       { url: '/favicon.ico', sizes: 'any' },
