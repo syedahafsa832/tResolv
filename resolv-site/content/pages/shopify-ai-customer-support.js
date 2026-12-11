@@ -3,7 +3,7 @@ export const page = {
   seo: {
     title: 'Shopify AI Customer Support | tResolv',
     description:
-      'tResolv connects to your Shopify store and Gmail inbox to answer order, refund, and shipping questions automatically, grounded in your real order data.',
+      'tResolv connects to your Shopify store, receives support email through forwarding, and sends replies through a separate Gmail send-only connection, grounded in your real order data.',
     keywords: 'Shopify AI customer support, Shopify AI support, Shopify customer service AI',
   },
   hero: {
@@ -19,7 +19,7 @@ export const page = {
     eyebrow: 'Short answer',
     title: 'Can tResolv answer Shopify order questions?',
     paragraphs: [
-      'Yes. tResolv connects to your Shopify store and your Gmail inbox, checks the live order (fulfillment, refund, and cancellation status) before replying, and answers questions about shipping, refunds, cancellations, and address changes.',
+      'Yes. tResolv receives forwarded customer support email, connects to your Shopify store, checks the live order (fulfillment, refund, and cancellation status) before preparing a reply, and answers questions about shipping, refunds, cancellations, and address changes.',
       'Refunds, cancellations, and address changes are staged for your one-tap approval and never execute without it.',
     ],
   },
@@ -62,7 +62,7 @@ export const page = {
       { icon: 'package', title: 'Order state awareness', body: 'Checks fulfillment and refund status before replying, so it never contradicts what already happened to an order.', note: 'No duplicate actions' },
       { icon: 'refund', title: 'Refund and cancellation actions', body: 'Stages refunds, cancellations, and address changes directly against the Shopify order for your approval.', note: 'Always requires your tap' },
       { icon: 'layers', title: 'Chat widget', body: 'A floating AI chat bubble on your storefront answers order, refund, and shipping questions live, grounded in the same Shopify data as email.', note: 'Same guardrails as email' },
-      { icon: 'mail', title: 'Gmail native', body: 'Connects via Google OAuth and processes email inside Google\'s infrastructure, nothing is copied to tResolv\'s servers.', note: 'Emails never leave Google' },
+      { icon: 'mail', title: 'Gmail native', body: 'Connects via Google OAuth and processes email inside Google\'s infrastructure, nothing is copied to tResolv\'s servers.', note: 'Forwarded messages are stored as ticket history' },
     ],
   },
   useCases: {
