@@ -42,7 +42,7 @@ export const page = {
       'Emails are processed inside Google\'s own infrastructure via the Gmail API, nothing is copied to or stored on tResolv\'s servers.',
     ],
     checks: [
-      { label: 'No inbox migration:', detail: 'connects to the Gmail address you already use for support.' },
+      { label: 'No inbox migration:', detail: 'uses your existing support address through forwarding; Gmail OAuth is used separately for sending replies.' },
       { label: 'Forwarded email intake:', detail: 'emails are never copied to or stored on tResolv\'s servers.' },
       { label: 'Confidence-scored drafts:', detail: 'every reply shows how sure the AI is before it sends.' },
     ],
