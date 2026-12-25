@@ -12,7 +12,7 @@ export default function TermsPage() {
     <PageShell>
       <div className="privacy-hero">
         <h1>Terms of Service</h1>
-        <p>Effective date: 6 August 2026</p>
+        <p>Effective date: 25 December 2026</p>
       </div>
 
       <div className="privacy-body">
@@ -48,7 +48,16 @@ export default function TermsPage() {
           <hr className="privacy-divider" />
 
           <h2>6. Payments and Plans</h2>
-          <p>tResolv offers both free and paid plans. Pricing may change from time to time, we&apos;ll always give notice before a change affects your current plan. You&apos;re responsible for any payments applicable to the plan you choose.</p>
+          <p>tResolv offers a free trial and paid monthly subscriptions. The free trial lasts 14 days, includes 25 AI replies, needs no credit card and never charges you when it ends.</p>
+          <p>Our order process is conducted by our online reseller Paddle.com. Paddle.com is the Merchant of Record for all our orders, and its <a href="https://www.paddle.com/legal/checkout-buyer-terms">Buyer Terms</a> apply to your purchase. We never receive or store your card details.</p>
+          <ul>
+            <li><strong>Renewal:</strong> subscriptions renew automatically every month until you cancel.</li>
+            <li><strong>Cancellation and refunds:</strong> see our <a href="/refunds">Cancellation and Refund Policy</a>.</li>
+            <li><strong>Price:</strong> a subscription bought under an offer keeps its agreed price for as long as it stays active. No price increase is scheduled.</li>
+            <li><strong>Usage:</strong> each plan includes a monthly number of AI-assisted conversations. One conversation is a customer case Luna successfully assists with, covering up to six AI turns within seven days. Spam, duplicates, failed replies and cases handled only by your team are not counted. Unused conversations do not carry over.</li>
+            <li><strong>Limits:</strong> when you reach your limit, incoming messages are kept and new cases go to your team. We never charge for extra usage or upgrade you automatically.</li>
+            <li><strong>Failed payments:</strong> paid access may pause if a payment cannot be collected within seven days.</li>
+          </ul>
 
           <hr className="privacy-divider" />
 

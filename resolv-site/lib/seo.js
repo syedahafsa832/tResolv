@@ -51,7 +51,7 @@ export function pricingOffers() {
     offerCount: tiers.length,
     url: absoluteUrl('/pricing'),
     description:
-      'Monthly plans starting at $49. 14-day free trial, no credit card required.',
+      '14-day free trial, no credit card required.',
     offers: tiers.map((t) => ({
       '@type': 'Offer',
       name: `${t.tier} plan`,

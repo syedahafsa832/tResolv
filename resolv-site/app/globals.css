@@ -1155,3 +1155,121 @@ button { font-family: inherit; cursor: pointer; }
 .compare-sources a:hover { text-decoration: underline; }
 .compare-table tbody th.row-label { background: transparent; text-transform: none; letter-spacing: 0; font-size: 14px; color: var(--text); font-weight: 600; }
 .compare-table caption.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---- HOLIDAY "JOB INTERVIEW" THEME ---------------------------------------
+   Warm ivory, champagne gold and deep teal on top of the brand teal. */
+:root { --ivory: #FCF9F0; --cream: #F5EDDA; --gold: #C7A35A; --gold-soft: #EAD9AC; --teal-deep: #0B4A55; }
+
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.holiday-banner { position: fixed; top: 0; left: 0; right: 0; z-index: 1200; display: flex; align-items: center; justify-content: center; gap: 12px;
+  padding: 9px 48px; background: var(--teal-deep); color: #FDF3D8; font-size: 13.5px; font-weight: 600; text-align: center; border-bottom: 2px solid var(--gold); }
+.holiday-banner a { text-decoration: underline; text-underline-offset: 3px; }
+.holiday-banner button { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); background: none; border: 0; color: inherit; font-size: 20px; line-height: 1; padding: 4px 8px; }
+
+.hire-hero, .interview-page {
+  position: relative; overflow: hidden;
+  background-color: var(--ivory);
+  background-image:
+    radial-gradient(rgba(150, 120, 60, 0.07) 1px, transparent 1px),
+    radial-gradient(rgba(150, 120, 60, 0.05) 1px, transparent 1px),
+    linear-gradient(180deg, var(--ivory) 0%, var(--cream) 100%);
+  background-size: 7px 7px, 11px 11px, 100% 100%;
+}
+.hire-hero { padding: calc(120px + var(--banner-h)) 0 72px; }
+.hire-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: 48px; align-items: center; position: relative; }
+.hire-copy h1 { font-size: clamp(36px, 4.8vw, 62px); line-height: 1.04; letter-spacing: -2px; color: var(--teal-deep); text-wrap: balance; margin-bottom: 18px; }
+.hire-sub { font-size: 18px; color: #3F5157; line-height: 1.65; max-width: 520px; margin-bottom: 26px; }
+.hire-form { display: flex; gap: 10px; flex-wrap: wrap; max-width: 560px; }
+.hire-form input { flex: 1 1 220px; min-width: 0; padding: 14px 16px; font: inherit; font-size: 16px; border-radius: 10px; border: 1.5px solid var(--gold-soft); background: #fff; color: var(--text); }
+.hire-form input:focus-visible { outline: 3px solid var(--accent); outline-offset: 1px; }
+.hire-form button { padding: 14px 22px; font-size: 15px; font-weight: 600; border: 0; border-radius: 10px; background: var(--teal-deep); color: #fff; }
+.hire-form button:hover { background: #083A43; }
+.hire-form button:disabled { opacity: 0.7; cursor: wait; }
+.hire-assurance { margin-top: 14px; font-size: 13.5px; font-weight: 600; color: var(--teal-deep); }
+.hire-control { font-size: 14px; color: #5C6B70; margin-top: 4px; }
+.hire-stage { display: flex; flex-direction: column; align-items: center; gap: 18px; min-width: 0; }
+
+.hire-confetti i { position: absolute; width: 6px; height: 11px; border-radius: 1px; background: var(--gold); opacity: 0.45; }
+.hire-confetti i:nth-child(1) { left: 4%; top: 22%; transform: rotate(24deg); }
+.hire-confetti i:nth-child(2) { left: 12%; top: 82%; transform: rotate(-40deg); }
+.hire-confetti i:nth-child(3) { left: 38%; top: 15%; transform: rotate(70deg); }
+.hire-confetti i:nth-child(4) { left: 47%; top: 88%; transform: rotate(12deg); }
+.hire-confetti i:nth-child(5) { left: 55%; top: 24%; transform: rotate(-18deg); }
+.hire-confetti i:nth-child(6) { left: 63%; top: 13%; transform: rotate(48deg); }
+.hire-confetti i:nth-child(7) { left: 91%; top: 19%; transform: rotate(-55deg); }
+.hire-confetti i:nth-child(8) { left: 95%; top: 58%; transform: rotate(30deg); }
+.hire-confetti i:nth-child(9) { left: 2%; top: 56%; transform: rotate(-12deg); }
+.hire-confetti i:nth-child(10) { left: 86%; top: 87%; transform: rotate(62deg); }
+
+/* Luna behind her desk. Sizes are relative to the scene width. */
+.luna-desk { position: relative; width: min(440px, 100%); aspect-ratio: 440 / 392; container-type: inline-size; }
+.luna-figure { position: absolute; left: 20%; width: 60%; top: 15.5%; }
+.luna-figure img { display: block; width: 100%; height: auto; }
+.luna-lid { position: absolute; top: 36.5%; height: 16.5%; width: 24%; background: #1EACB8; border-radius: 45% 45% 50% 50%; border-bottom: 2px solid #101416; transform: scaleY(0); transform-origin: top; animation: luna-blink 5.5s infinite; }
+.luna-lid-left { left: 24%; }
+.luna-lid-right { left: 55.5%; }
+@keyframes luna-blink { 0%, 93%, 100% { transform: scaleY(0); } 95%, 96.5% { transform: scaleY(1); } }
+.luna-bubble { position: absolute; z-index: 3; right: 0; top: 0; padding: 7px 12px; background: #fff; border: 1.5px solid var(--gold-soft); border-radius: 14px 14px 14px 3px; font-size: 13px; font-weight: 600; color: var(--teal-deep); box-shadow: 0 6px 16px rgba(80, 60, 20, 0.08); }
+.desk-top { position: absolute; z-index: 2; left: 0; right: 0; top: 66%; height: 15%; background: linear-gradient(#D9BE85, #C9AA6B); border-radius: 8px; box-shadow: 0 10px 18px rgba(70, 50, 15, 0.16); }
+.desk-front { position: absolute; z-index: 1; left: 4%; right: 4%; top: 79%; bottom: 3%; background: linear-gradient(#0F5661, #0B4A55); border-radius: 0 0 14px 14px; border-top: 3px solid var(--gold-soft); }
+.desk-resume { position: absolute; left: 5%; bottom: 30%; width: 17cqw; padding: 2cqw; background: #fff; border-radius: 3px; transform: rotate(-7deg); box-shadow: 0 4px 10px rgba(0,0,0,0.12); }
+.desk-resume b { display: block; font-size: 2.6cqw; color: var(--teal-deep); margin-bottom: 1.2cqw; }
+.desk-resume i { display: block; height: 0.9cqw; margin-bottom: 1.1cqw; background: #D8DEE0; border-radius: 2px; }
+.desk-resume i:last-child { width: 60%; margin-bottom: 0; }
+.desk-notebook { position: absolute; left: 38%; bottom: 35%; width: 21cqw; height: 13cqw; perspective: 500px; }
+.desk-page { position: absolute; inset: 0; border-radius: 3px; background: repeating-linear-gradient(#FFFDF6 0 1.9cqw, #DDE6E8 1.9cqw 2.2cqw); box-shadow: 0 4px 10px rgba(0,0,0,0.14); }
+.desk-cover { position: absolute; inset: 0; border-radius: 3px; background: var(--accent); border-left: 1.2cqw solid var(--teal-deep); transform-origin: left center; transition: transform 0.9s ease; }
+.is-started .desk-cover { transform: rotateY(-152deg); }
+.desk-pen { position: absolute; left: 63%; bottom: 42%; width: 15cqw; height: 1.6cqw; border-radius: 1cqw; background: linear-gradient(90deg, #111 0 12%, var(--gold) 12% 18%, var(--teal-deep) 18%); transform: rotate(-32deg); animation: pen-tap 4s ease-in-out infinite; }
+@keyframes pen-tap { 0%, 80%, 100% { transform: rotate(-32deg); } 85% { transform: rotate(-24deg); } 90% { transform: rotate(-34deg); } }
+.desk-nameplate { position: absolute; right: 4%; bottom: 14%; padding: 1.4cqw 3cqw; text-align: center; background: linear-gradient(135deg, #F6E7BA, #D7B66D); border-radius: 3px; font-size: 3.4cqw; font-weight: 700; letter-spacing: 0.12em; color: #3B2E0E; line-height: 1.25; box-shadow: 0 4px 8px rgba(0,0,0,0.18); }
+.desk-nameplate small { display: block; font-size: 2.2cqw; font-weight: 600; letter-spacing: 0.04em; }
+
+.offer-tag { position: relative; overflow: hidden; width: min(340px, 100%); padding: 18px 22px; background: #FFFDF7; border: 1.5px solid var(--gold); border-radius: 14px; box-shadow: 0 12px 28px rgba(110, 85, 25, 0.12); text-align: left; }
+.offer-tag::after { content: ''; position: absolute; top: 14px; right: -34px; width: 120px; height: 14px; transform: rotate(45deg); background: linear-gradient(90deg, #B8934A, #E9D39A, #B8934A); }
+.offer-tag-label { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #7A5E1F; }
+.offer-tag-pay { color: var(--teal-deep); font-size: 15px; }
+.offer-tag-pay strong { font-size: 38px; letter-spacing: -1px; margin-right: 3px; }
+.offer-tag ul { list-style: none; font-size: 13.5px; color: #3F5157; margin-bottom: 10px; }
+.offer-tag li::before { content: '✓ '; color: var(--accent-text); font-weight: 700; }
+.offer-tag a { font-size: 14px; font-weight: 700; color: var(--teal-deep); text-decoration: underline; text-underline-offset: 3px; }
+.price-card-holiday { border-color: var(--gold) !important; background: #FFFDF7 !important; }
+
+.interview-page { padding: calc(108px + var(--banner-h)) 0 72px; min-height: 80vh; }
+.interview { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 40px; align-items: start; }
+.interview-side { position: sticky; top: 108px; }
+.interview-main { min-width: 0; }
+.interview-main h1 { font-size: clamp(30px, 3.6vw, 44px); color: var(--teal-deep); letter-spacing: -1.2px; margin-bottom: 12px; }
+.interview-main h2 { font-size: 22px; color: var(--teal-deep); margin-bottom: 12px; }
+.interview-meta { font-size: 13.5px; color: #5C6B70; margin: 6px 0; overflow-wrap: anywhere; }
+.interview-meta a, .interview-sources a { color: var(--accent-text); text-decoration: underline; }
+.interview-orders { display: flex; flex-direction: column; gap: 3px; margin: 14px 0; padding: 12px 14px; border: 1px dashed var(--gold); border-radius: 10px; font-size: 13px; background: rgba(255,255,255,0.6); }
+.interview-log { display: flex; flex-direction: column; gap: 16px; margin: 16px 0; }
+.interview-q { margin-left: auto; width: fit-content; max-width: 85%; padding: 10px 14px; border-radius: 14px 14px 3px 14px; background: var(--teal-deep); color: #fff; margin-bottom: 8px; overflow-wrap: anywhere; }
+.interview-a { max-width: 92%; padding: 12px 16px; border-radius: 14px 14px 14px 3px; background: #fff; border: 1px solid var(--gold-soft); overflow-wrap: anywhere; }
+.interview-unverified { font-size: 12.5px; color: #92400E; margin-top: 6px; }
+.interview-sources { font-size: 12.5px; color: #5C6B70; margin-top: 6px; }
+.interview-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.interview-chips button { padding: 8px 12px; font-size: 13px; border-radius: 999px; border: 1px solid var(--gold-soft); background: #fff; color: var(--teal-deep); }
+.interview-error { margin: 14px 0; color: #991B1B; font-weight: 500; }
+.interview-next { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--gold-soft); display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+
+@media (max-width: 900px) {
+  .hire-grid, .interview { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .hire-hero { padding-top: calc(96px + var(--banner-h)); }
+  .interview-side { position: static; max-width: 320px; margin: 0 auto; width: 100%; }
+  .hire-copy h1 { letter-spacing: -1px; }
+}
+@media (max-width: 520px) { .hire-form button, .hire-form input { flex: 1 1 100%; } }
+@media (prefers-reduced-motion: reduce) {
+  .luna-lid, .desk-pen { animation: none; }
+  .desk-cover { transition: none; }
+}
+.hire-copy { position: relative; z-index: 1; }
+@media (min-width: 901px) {
+  .price-grid-two { grid-template-columns: repeat(2, 1fr); max-width: 760px; }
+  .price-grid-four { grid-template-columns: repeat(4, 1fr); }
+  .price-grid-four .price-card { padding-left: 22px; padding-right: 22px; }
+}
+@media (max-width: 900px) { .hire-confetti i:nth-child(-n+5) { display: none; } }

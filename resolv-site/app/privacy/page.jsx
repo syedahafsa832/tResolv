@@ -12,7 +12,7 @@ export default function PrivacyPage() {
     <PageShell>
       <div className="privacy-hero">
         <h1>Privacy Policy</h1>
-        <p>Last updated: 28 November 2026</p>
+        <p>Last updated: 25 December 2026</p>
       </div>
 
       <div className="privacy-body">
@@ -71,8 +71,10 @@ export default function PrivacyPage() {
             <li><strong>Supabase</strong> — account authentication and the application database; our production project is hosted in the Singapore region (ap-southeast-1)</li>
             <li><strong>Render</strong> — backend hosting; our current backend service is hosted in Ohio, United States</li>
             <li><strong>Vercel</strong> — website and dashboard hosting and delivery</li>
+            <li><strong>Paddle</strong> — Merchant of Record for subscriptions; it collects and processes payment details, which tResolv never receives or stores</li>
             <li><strong>Shopify</strong> — the merchant&apos;s store platform and source of the order information used for support</li>
           </ul>
+          <p><strong>Interview Luna preview:</strong> when a visitor enters a store address, tResolv reads a small number of that store&apos;s public pages and sends the visitor&apos;s questions with excerpts from those pages to the AI providers named above (never DeepSeek). The preview needs no account, never touches merchant or customer records, and uses fictional orders. Preview content is deleted after 24 hours. We keep daily request counters, keyed by a one-way hash of the visitor&apos;s IP address, to prevent abuse. Please don&apos;t enter personal information in the preview.</p>
           <p>Because these providers operate in different countries and regions, information may be processed outside the merchant&apos;s country. We use these services to provide, secure, and support tResolv, not to sell merchant or customer information.</p>
 
           <hr className="privacy-divider" />

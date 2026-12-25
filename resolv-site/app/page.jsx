@@ -12,6 +12,12 @@ import JsonLd           from '@/components/seo/JsonLd';
 import { buildMetadata, softwareApplicationSchema, faqPageSchema, organizationSchema, websiteSchema } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 import { faqs as homepageFaqs } from '@/content/homepageFaqs';
+import HireHero         from '@/components/HireHero';
+import HolidayBanner    from '@/components/HolidayBanner';
+import { getHolidayOffer } from '@/lib/offer';
+
+export const revalidate = 300;
+const SHOW_HIRE_HERO = process.env.NEXT_PUBLIC_HIRE_HERO !== 'false';
 
 export const metadata = buildMetadata({
   title: 'tResolv | AI Support Employee for Shopify Brands',
@@ -32,18 +38,20 @@ const schema = [
   websiteSchema(),
 ];
 
-export default function Home() {
+export default async function Home() {
+  const offer = await getHolidayOffer();
   return (
     <>
       <JsonLd data={schema} />
+      {offer.available && <HolidayBanner />}
       <Nav />
       <main>
-        <Hero />
+        {SHOW_HIRE_HERO ? <HireHero offer={offer} /> : <Hero />}
         <ProblemList />
         <ProductVideo />
         <ScenarioExplorer />
         <SafetyControl />
-        <Pricing linkToPage />
+        <Pricing linkToPage offer={offer} />
         <FAQ linkToPage />
         <PreCTA />
       </main>

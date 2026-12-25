@@ -12,6 +12,7 @@ const companyLinks = [
 const legalLinks = [
   { href: '/privacy', label: 'Privacy' },
   { href: '/terms', label: 'Terms' },
+  { href: '/refunds', label: 'Refunds' },
   { href: '/security', label: 'Security' },
 ];
 
