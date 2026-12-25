@@ -121,6 +121,10 @@ export default function InterviewRoom({ apiUrl, initialUrl, offer }) {
   };
 
   const finished = Boolean(session) && (session.questions_left <= 0 || error?.code === 'done');
+  // The next-step buttons sit under a long log: bring them into view.
+  useEffect(() => {
+    if (finished) document.querySelector('.iv-next')?.scrollIntoView({ block: 'end', behavior: 'smooth' });
+  }, [finished, turns.length]);
   const limited = error?.code === 'limit';
   const expired = error?.code === 'expired';
   const badSite = !session && SITE_ERRORS.includes(error?.code);
