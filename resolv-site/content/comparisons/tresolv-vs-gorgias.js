@@ -39,7 +39,7 @@ export const page = {
       { label: 'Scope:', detail: 'Gorgias is a conversational AI platform for ecommerce with broad Shopify action support (per Gorgias\'s own positioning). tResolv is narrower: an AI employee for Shopify support email and storefront chat.' },
       { label: 'Where the work happens:', detail: 'tResolv works inside the Gmail inbox you already use. Gorgias uses a dedicated customer support workspace (see the table above).' },
       { label: 'Approvals for money:', detail: 'tResolv stages every refund, cancellation, and address change for your one-tap approval by default. How financial actions are handled in a Gorgias setup: not verified here, see Gorgias\'s documentation.' },
-      { label: 'Setup and pricing:', detail: 'tResolv typically connects to Gmail and Shopify in under 10 minutes. tResolv’s standard plans are $19 and $39 per month, with custom Scale pricing with a 14-day free trial and no credit card required. Gorgias setup time and pricing: not verified here, see its pricing page.' },
+      { label: 'Setup and pricing:', detail: 'tResolv is set up by connecting Shopify and Gmail. tResolv’s standard plans are $19 and $39 per month, with custom Scale pricing with a 14-day free trial and no credit card required. Gorgias setup time and pricing: not verified here, see its pricing page.' },
     ],
   },
   whoFor: {

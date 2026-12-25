@@ -59,7 +59,7 @@ export default async function Page() {
         paragraphs={[
           'You get 14 days of full access, and no credit card is required to start.',
           'The trial includes 25 AI replies. When it ends nothing is charged: you choose whether to subscribe to a paid plan.',
-          'Most brands go live in under 10 minutes: connect Shopify, forward your support email to tResolv, and connect Gmail so approved replies can be sent.',
+          'To go live: connect Shopify, forward your support email to tResolv, and connect Gmail so approved replies can be sent.',
         ]}
       />
       <CTABand

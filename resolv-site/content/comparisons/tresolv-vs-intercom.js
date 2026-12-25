@@ -39,7 +39,7 @@ export const page = {
       { label: 'Scope:', detail: 'Intercom is a broadly positioned AI-first customer service platform used across businesses and channels. tResolv is a dedicated AI employee for Shopify support email and storefront chat.' },
       { label: 'Purpose-built vs. configured:', detail: 'tResolv comes set up around Gmail and Shopify. A general-purpose platform is configured toward a use case; how much configuration Shopify support needs in Intercom: not verified here.' },
       { label: 'Approvals for money:', detail: 'tResolv stages every refund, cancellation, and address change for your one-tap approval. Intercom\'s approval behavior: not verified here, see its documentation.' },
-      { label: 'Setup and pricing:', detail: 'tResolv typically connects to Gmail and Shopify in under 10 minutes. tResolv’s standard plans are $19 and $39 per month, with custom Scale pricing with a 14-day free trial and no credit card required. Intercom setup time and pricing: not verified here, see its pricing page.' },
+      { label: 'Setup and pricing:', detail: 'tResolv is set up by connecting Shopify and Gmail. tResolv’s standard plans are $19 and $39 per month, with custom Scale pricing with a 14-day free trial and no credit card required. Intercom setup time and pricing: not verified here, see its pricing page.' },
     ],
   },
   whoFor: {
