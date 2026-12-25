@@ -27,7 +27,7 @@ export const page = {
       { label: 'Financial actions always require approval', resolv: 'Yes, by default, not a setting to configure', competitor: 'Gorgias offers configurable workflows. Check current documentation for how financial actions are handled in your implementation.' },
       { label: 'AI draft confidence visibility', resolv: 'Confidence score shown on every drafted reply.', competitor: 'Check current product documentation.' },
       { label: 'AI resolution approach', resolv: 'Designed to automate a large share of repetitive customer conversations while keeping financial actions under human approval.', competitor: 'Not publicly confirmed.' },
-      { label: 'Setup time', resolv: 'Typically under 10 minutes', competitor: 'Varies depending on configuration.' },
+      { label: 'Setup time', resolv: 'Connect Shopify and Gmail; no code', competitor: 'Varies depending on configuration.' },
       ...sharedRows('Gorgias', { aiClaim: 'Yes, a conversational AI platform for ecommerce (per Gorgias)' }),
     ],
   },
