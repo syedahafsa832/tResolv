@@ -1,36 +1,37 @@
-'use client';
-
-import { useState } from 'react';
 import LunaDesk from '@/components/LunaDesk';
 import OfferCard from '@/components/OfferCard';
+import { HOLIDAY_THEME } from '@/lib/offer';
 
-// "Job interview" hero. Swap back to the original with NEXT_PUBLIC_HIRE_HERO=false.
+// "Job interview" hero. Swap back to the original with NEXT_PUBLIC_HIRE_HERO=false;
+// turn the seasonal styling and offer off with NEXT_PUBLIC_HOLIDAY_THEME=false.
 export default function HireHero({ offer }) {
-  const [started, setStarted] = useState(false);
-
   return (
-    <section className="hire-hero">
-      <div className="hire-confetti" aria-hidden="true">
-        {Array.from({ length: 10 }, (_, i) => <i key={i} />)}
-      </div>
+    <section className={`hire-hero${HOLIDAY_THEME ? ' is-holiday' : ''}`}>
       <div className="wrap hire-grid">
         <div className="hire-copy">
+          <p className="hire-eyebrow">
+            {HOLIDAY_THEME ? 'Year-end hiring · ' : ''}AI customer support employee for Shopify stores
+          </p>
           <h1>Your next employee is waiting for an interview.</h1>
           <p className="hire-sub">Give Luna your store. Ask her what your customers ask. See if you&apos;d hire her.</p>
 
           {/* A plain GET form, so it also works before JavaScript loads. */}
-          <form className="hire-form" action="/interview" method="get" onSubmit={() => setStarted(true)}>
+          <form className="hire-form" action="/interview" method="get">
             <label htmlFor="hire-url" className="sr-only">Your store URL</label>
             <input id="hire-url" name="url" type="text" inputMode="url" autoComplete="url" required placeholder="yourstore.com" />
             <button type="submit">Interview Luna for free</button>
           </form>
-          <p className="hire-assurance">10 free questions · No signup · No installation</p>
+          <ul className="hire-assurance">
+            <li>10 free questions</li>
+            <li>No signup</li>
+            <li>No installation</li>
+          </ul>
           <p className="hire-control">She handles the questions. You stay in control.</p>
         </div>
 
         <div className="hire-stage">
-          <LunaDesk started={started} />
-          {offer?.available && <OfferCard offer={offer} />}
+          <LunaDesk />
+          {HOLIDAY_THEME && <OfferCard offer={offer} />}
         </div>
       </div>
     </section>

@@ -11,9 +11,9 @@ export const revalidate = 300;
 
 const path = '/pricing';
 const seo = {
-  title: 'tResolv Pricing: AI Support Plans from $49/month',
+  title: 'tResolv Pricing: AI Support Plans from $9/month',
   description:
-    'tResolv plans: Starter $49, Growth $99, and Scale from $249 per month. 14-day free trial, no credit card required, no setup fees, no per-ticket charges.',
+    'tResolv plans: Starter $19, Growth $39, and custom Scale pricing. 14-day free trial, no credit card required, no setup fees, no per-ticket charges.',
 };
 
 export async function generateMetadata() {
@@ -46,8 +46,8 @@ export default async function Page() {
       <PageHero
         eyebrow="Pricing"
         title="tResolv pricing:"
-        titleAccent={offer.available ? 'plans from $9 a month.' : 'plans from $49 a month.'}
-        descriptor={`Pricing for tResolv, the AI customer support employee for Shopify brands: ${offer.available ? 'Holiday $9, ' : ''}Starter $49, Growth $99, and Scale from $249 per month, with a 14-day free trial.`}
+        titleAccent={offer.available ? 'plans from $9 a month.' : 'plans from $19 a month.'}
+        descriptor={`Pricing for tResolv, the AI customer support employee for Shopify brands: ${offer.available ? 'Holiday $9, ' : ''}Starter $19, Growth $39, and custom Scale pricing, with a 14-day free trial.`}
         sub="No setup fees, no per-ticket charges and no automatic overage charges. Start with a 14-day free trial; no credit card required."
       />
       <Pricing offer={offer} />

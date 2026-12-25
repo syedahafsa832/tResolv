@@ -1,7 +1,8 @@
 // Single source for plan data: rendered by components/Pricing.jsx (homepage
 // and /pricing) and summarized into SoftwareApplication offers in lib/seo.js,
 // so the structured data can never drift from the visible pricing.
-// `amount` is the monthly USD figure (the Scale plan is a starting price).
+// `amount` is the monthly USD figure (Scale is quoted per store). Starter and Growth are
+// proposed prices: confirm before launch.
 export const tiers = [
   {
     id: 'starter',
@@ -9,8 +10,8 @@ export const tiers = [
     kicker: 'Get help',
     name: 'The Support Sidekick',
     desc: 'For founders who are tired of answering the same customer questions.',
-    price: '$49',
-    amount: 49,
+    price: '$19',
+    amount: 19,
     per: '/month',
     cta: 'Start free trial →',
     href: 'https://app.tresolv.online',
@@ -38,27 +39,27 @@ export const tiers = [
     kicker: 'Get out of the inbox',
     name: 'The AI Support Employee',
     desc: 'For Shopify brands ready to stop managing their inbox themselves.',
-    price: '$99',
-    amount: 99,
+    price: '$39',
+    amount: 39,
     per: '/month',
     cta: 'Start free trial →',
     href: 'https://app.tresolv.online',
     plusNote: 'Includes everything in Starter, plus:',
     features: [
-      '250 AI-assisted conversations per month',
+      '300 AI-assisted conversations per month',
       'Autopilot for high-confidence routine tickets',
       'Shopify action workflows',
       'Refund approval workflows',
       'Cancellation approval workflows',
       'Address-change workflows',
-      'AfterShip live tracking',
+      'Optional AfterShip live tracking (your own key)',
       'Live storefront chat',
       'Customizable Luna identity',
       'Priority support',
     ],
     quote: 'Your AI support employee.',
-    featured: true,
-    popular: true,
+    featured: false,
+    popular: false,
   },
   {
     id: 'scale',
@@ -66,9 +67,9 @@ export const tiers = [
     kicker: 'Build your support operation',
     name: 'The Support Department',
     desc: 'For brands where support is becoming a real operational bottleneck.',
-    price: '$249',
-    amount: 249,
-    per: '/month+',
+    price: 'Custom',
+    amount: null,
+    per: '',
     cta: 'Talk to us →',
     href: 'https://calendar.app.google/YkSqLTsYr18bUP2Z6',
     features: [
@@ -77,7 +78,7 @@ export const tiers = [
       'Shopify action execution with existing approval safeguards',
       'Custom integrations',
       'Custom agent identity/branding',
-      'AfterShip',
+      'Optional AfterShip tracking',
       'Priority support',
       'Dedicated onboarding',
       'Custom SLA options',

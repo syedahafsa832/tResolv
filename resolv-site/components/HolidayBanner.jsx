@@ -30,7 +30,7 @@ export default function HolidayBanner() {
 
   return (
     <div className="holiday-banner" ref={ref} role="region" aria-label="Holiday offer">
-      <a href="https://app.tresolv.online/upgrade">The Holiday Hiring Event — Hire Luna for $9/month.</a>
+      <a href="/early-access">Year-end hiring: Luna for $9 a month. Apply for early access</a>
       <button
         type="button"
         aria-label="Dismiss holiday offer banner"

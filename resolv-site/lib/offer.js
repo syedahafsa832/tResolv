@@ -19,3 +19,6 @@ export async function getHolidayOffer() {
     return { available: false };
   }
 }
+
+// Seasonal styling and the $9 offer. Set NEXT_PUBLIC_HOLIDAY_THEME=false to retire it.
+export const HOLIDAY_THEME = process.env.NEXT_PUBLIC_HOLIDAY_THEME !== 'false';

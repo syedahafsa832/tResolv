@@ -40,7 +40,7 @@ export const page = {
       { label: 'Where the AI works:', detail: 'Inside a separate helpdesk interface, or inside the inbox you already use. tResolv works inside Gmail.' },
       { label: 'Financial governance:', detail: 'Whether refunds, cancellations, and address changes need human approval by default or are configurable. tResolv stages all three for your one-tap approval by default.' },
       { label: 'Shopify depth:', detail: 'How much of your Shopify order data and how many order actions the tool can use. Compare current documentation rather than marketing pages. tResolv supports staged refunds, cancellations, and address changes, and routes exchanges to your support team.' },
-      { label: 'Setup effort and pricing:', detail: 'How long it takes to go live and how pricing scales with volume. tResolv typically connects in under 10 minutes. tResolv’s standard plans are $49, $99, and $249+ per month with a 14-day free trial and no credit card required.' },
+      { label: 'Setup effort and pricing:', detail: 'How long it takes to go live and how pricing scales with volume. tResolv typically connects in under 10 minutes. tResolv’s standard plans are $19 and $39 per month, with custom Scale pricing with a 14-day free trial and no credit card required.' },
     ],
   },
   whoFor: {
@@ -89,7 +89,7 @@ export const page = {
     { q: 'Is switching from Gorgias difficult?', a: 'Migration effort depends on your current setup. tResolv itself is designed to connect to Gmail and Shopify in about 10 minutes.' },
     { q: 'Are there other Gorgias alternatives besides tResolv?', a: 'Yes, the broader market includes several customer service platforms. This page focuses specifically on the tResolv approach rather than surveying every alternative.' },
     { q: 'Can I try tResolv without committing?', a: 'Yes. The 14-day free trial requires no credit card.' },
-    { q: 'How much does tResolv cost?', a: 'tResolv’s standard plans are $49, $99, and $249+ per month with a 14-day free trial and no credit card required. See the pricing page for what each plan includes.' },
+    { q: 'How much does tResolv cost?', a: 'tResolv’s standard plans are $19 and $39 per month, with custom Scale pricing with a 14-day free trial and no credit card required. See the pricing page for what each plan includes.' },
     { q: 'Does tResolv work with platforms other than Shopify?', a: 'No. tResolv is built specifically for Shopify and does not currently support other ecommerce platforms.' },
   ],
   relatedLinks: [
