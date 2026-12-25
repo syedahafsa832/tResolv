@@ -86,7 +86,7 @@ export const page = {
   },
   faqs: [
     { q: 'What is the biggest difference between tResolv and Gorgias?', a: 'tResolv works inside your existing Gmail inbox and stages every financial action for approval by default. Gorgias is a broader conversational AI helpdesk platform with its own dedicated interface.' },
-    { q: 'Is switching from Gorgias difficult?', a: 'Migration effort depends on your current setup. tResolv itself is designed to connect to Gmail and Shopify in about 10 minutes.' },
+    { q: 'Is switching from Gorgias difficult?', a: 'Migration effort depends on your current setup. tResolv itself connects to Gmail and Shopify without code.' },
     { q: 'Are there other Gorgias alternatives besides tResolv?', a: 'Yes, the broader market includes several customer service platforms. This page focuses specifically on the tResolv approach rather than surveying every alternative.' },
     { q: 'Can I try tResolv without committing?', a: 'Yes. The 14-day free trial requires no credit card.' },
     { q: 'How much does tResolv cost?', a: 'tResolv’s standard plans are $19 and $39 per month, with custom Scale pricing with a 14-day free trial and no credit card required. See the pricing page for what each plan includes.' },
