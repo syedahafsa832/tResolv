@@ -23,7 +23,7 @@ export const page = {
     rows: [
       { label: 'Category', resolv: 'AI customer support employee', competitor: 'Enterprise customer service platform' },
       { label: 'Shopify-native order actions', resolv: 'Yes, refunds, cancellations, address changes staged directly from order data', competitor: 'Not a primary focus of Zendesk\'s publicly available positioning. Check current documentation for specifics.' },
-      { label: 'Setup complexity', resolv: 'Gmail + Shopify connection, typically live within 10 minutes', competitor: 'Designed for enterprise deployments and a wide range of support use cases. Setup varies depending on configuration.' },
+      { label: 'Setup complexity', resolv: 'Gmail + Shopify connection', competitor: 'Designed for enterprise deployments and a wide range of support use cases. Setup varies depending on configuration.' },
       { label: 'Primary buyer', resolv: 'Shopify brand owners and small support teams', competitor: 'Enterprise support organizations' },
       { label: 'Financial approval workflow', resolv: 'Refunds, cancellations, and address changes require approval before execution.', competitor: 'Not publicly confirmed as a default workflow.' },
       { label: 'AI draft confidence visibility', resolv: 'Confidence score shown on every drafted reply.', competitor: 'Check current product documentation.' },
@@ -39,7 +39,7 @@ export const page = {
       { label: 'Scope:', detail: 'Zendesk is a broad customer service platform used by teams from small businesses to large enterprises across many industries. tResolv is deliberately narrow: an AI employee for Shopify support email and storefront chat.' },
       { label: 'Shopify focus:', detail: 'tResolv is built around Shopify order data and staged Shopify actions. Zendesk\'s Shopify-specific capabilities: not verified here, see its documentation.' },
       { label: 'Approvals for money:', detail: 'tResolv stages every refund, cancellation, and address change for your one-tap approval. Zendesk\'s default approval workflow: not verified here.' },
-      { label: 'Setup and pricing:', detail: 'tResolv typically connects to Gmail and Shopify in about 10 minutes. tResolv plans are $49, $99, and $249+ per month with a 14-day free trial and no credit card required. Zendesk timelines vary by plan and use case; its pricing is not verified here.' },
+      { label: 'Setup and pricing:', detail: 'tResolv is set up by connecting Shopify and Gmail. tResolv’s standard plans are $19 and $39 per month, with custom Scale pricing with a 14-day free trial and no credit card required. Zendesk timelines vary by plan and use case; its pricing is not verified here.' },
     ],
   },
   whoFor: {
@@ -87,9 +87,9 @@ export const page = {
     { q: 'Is tResolv trying to replace Zendesk for enterprise teams?', a: 'No. tResolv is built specifically for Shopify brands, not as a general enterprise service platform replacement.' },
     { q: 'We already have Zendesk set up, is switching worth it?', a: 'That depends on your team\'s needs. If Zendesk manages your support well, the more relevant question is whether AI is actually resolving tickets inside it or just organizing them.' },
     { q: 'Can I use tResolv alongside Zendesk?', a: 'tResolv is designed primarily for Shopify brands using Gmail and Shopify workflows. If your team already uses Zendesk, evaluate whether your support process requires both systems. Check current integration options before planning a deployment.' },
-    { q: 'How long does tResolv take to set up compared to Zendesk?', a: 'Most Shopify brands connect Gmail and Shopify and are live within about 10 minutes. Zendesk implementation timelines vary by plan and use case, check current documentation for a direct comparison.' },
+    { q: 'How long does tResolv take to set up compared to Zendesk?', a: 'Setup means connecting Shopify and Gmail and forwarding support email, with no code. Zendesk implementation timelines vary by plan and use case, check current documentation for a direct comparison.' },
     { q: 'What is the main difference between tResolv and Zendesk?', a: 'Zendesk is a broad customer service platform for many kinds of teams. tResolv is a focused AI employee for Shopify brands that works inside Gmail and stages every refund, cancellation, and address change for approval.' },
-    { q: 'How does tResolv pricing compare with Zendesk?', a: 'tResolv plans are $49, $99, and $249+ per month with a 14-day free trial and no credit card required. Zendesk pricing is not verified here; check its pricing page for current plans.' },
+    { q: 'How does tResolv pricing compare with Zendesk?', a: 'tResolv’s standard plans are $19 and $39 per month, with custom Scale pricing with a 14-day free trial and no credit card required. Zendesk pricing is not verified here; check its pricing page for current plans.' },
   ],
   relatedLinks: [
     { href: '/ai-customer-support-employee', label: 'AI Customer Support Employee' },

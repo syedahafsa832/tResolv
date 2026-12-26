@@ -5,15 +5,26 @@ import TextSection from '@/components/seo/TextSection';
 import CTABand from '@/components/seo/CTABand';
 import RelatedLinks from '@/components/seo/RelatedLinks';
 import Pricing from '@/components/Pricing';
+import { getHolidayOffer } from '@/lib/offer';
+
+export const revalidate = 300;
 
 const path = '/pricing';
 const seo = {
-  title: 'tResolv Pricing: AI Support Plans from $49/month',
+  title: 'tResolv Pricing: AI Support Plans from $9/month',
   description:
-    'tResolv plans: Starter $49, Growth $99, and Scale from $249 per month. 14-day free trial, no credit card required, no setup fees, no per-ticket charges.',
+    'tResolv plans: Starter $19, Growth $39, and custom Scale pricing. 14-day free trial, no credit card required, no setup fees, no per-ticket charges.',
 };
 
-export const metadata = buildMetadata({ ...seo, path });
+export async function generateMetadata() {
+  const offer = await getHolidayOffer();
+  return buildMetadata({
+    ...(offer.available
+      ? { ...seo, title: 'tResolv Pricing: AI Support Plans from $9/month' }
+      : seo),
+    path,
+  });
+}
 
 const relatedLinks = [
   { href: '/shopify-ai-customer-support', label: 'Shopify AI Customer Support' },
@@ -23,7 +34,8 @@ const relatedLinks = [
   { href: '/tresolv-vs-gorgias', label: 'tResolv vs Gorgias' },
 ];
 
-export default function Page() {
+export default async function Page() {
+  const offer = await getHolidayOffer();
   const breadcrumb = [{ label: 'Home', path: '/' }, { label: 'Pricing' }];
   const schema = [
     softwareApplicationSchema({ name: 'tResolv', description: seo.description, path }),
@@ -34,11 +46,11 @@ export default function Page() {
       <PageHero
         eyebrow="Pricing"
         title="tResolv pricing:"
-        titleAccent="plans from $49 a month."
-        descriptor="Pricing for tResolv, the AI customer support employee for Shopify brands: Starter $49, Growth $99, and Scale from $249 per month, with a 14-day free trial."
-        sub="Founding launch pricing with no setup fees and no per-ticket charges. Start with a 14-day free trial; no credit card required."
+        titleAccent={offer.available ? 'plans from $9 a month.' : 'plans from $19 a month.'}
+        descriptor={`Pricing for tResolv, the AI customer support employee for Shopify brands: ${offer.available ? 'Holiday $9, ' : ''}Starter $19, Growth $39, and custom Scale pricing, with a 14-day free trial.`}
+        sub="No setup fees, no per-ticket charges and no automatic overage charges. Start with a 14-day free trial; no credit card required."
       />
-      <Pricing />
+      <Pricing offer={offer} />
       <TextSection
         id="trial-terms"
         alt
@@ -46,8 +58,8 @@ export default function Page() {
         title="How the 14-day free trial works"
         paragraphs={[
           'You get 14 days of full access, and no credit card is required to start.',
-          'When your trial ends, we ask you directly whether you want to continue on a paid plan. There are no surprise charges and no auto-billing.',
-          'Most brands go live in under 10 minutes: connect Gmail with one Google OAuth click, connect Shopify, and tResolv starts reading your inbox.',
+          'The trial includes 25 AI replies. When it ends nothing is charged: you choose whether to subscribe to a paid plan.',
+          'To go live: connect Shopify, forward your support email to tResolv, and connect Gmail so approved replies can be sent.',
         ]}
       />
       <CTABand

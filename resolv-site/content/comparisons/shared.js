@@ -53,7 +53,7 @@ export function sharedRows(name, { aiClaim } = {}) {
     },
     {
       label: 'Pricing',
-      resolv: { prefix: '$49, $99, and $249+ per month. 14-day free trial.', text: 'See tResolv pricing', href: '/pricing' },
+      resolv: { prefix: '$19 and $39 per month, with custom Scale pricing. 14-day free trial.', text: 'See tResolv pricing', href: '/pricing' },
       competitor: { prefix: 'Plans and prices change.', text: `See ${name}'s pricing page`, href: pricing.href },
     },
   ];

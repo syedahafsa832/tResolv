@@ -26,7 +26,7 @@ export const page = {
       { label: 'Shopify order-state awareness', resolv: 'Yes, checks live fulfillment and refund status before replying', competitor: 'Not publicly confirmed.' },
       { label: 'Financial actions always require approval', resolv: true, competitor: 'Not publicly confirmed.' },
       { label: 'AI draft confidence visibility', resolv: 'Confidence score shown on every drafted reply.', competitor: 'Check current product documentation.' },
-      { label: 'Setup time', resolv: 'Typically under 10 minutes', competitor: 'Varies depending on configuration.' },
+      { label: 'Setup time', resolv: 'Connect Shopify and Gmail; no code', competitor: 'Varies depending on configuration.' },
       ...sharedRows('Intercom', { aiClaim: 'Yes, an AI-first customer service platform (per Intercom)' }),
     ],
   },
@@ -39,7 +39,7 @@ export const page = {
       { label: 'Scope:', detail: 'Intercom is a broadly positioned AI-first customer service platform used across businesses and channels. tResolv is a dedicated AI employee for Shopify support email and storefront chat.' },
       { label: 'Purpose-built vs. configured:', detail: 'tResolv comes set up around Gmail and Shopify. A general-purpose platform is configured toward a use case; how much configuration Shopify support needs in Intercom: not verified here.' },
       { label: 'Approvals for money:', detail: 'tResolv stages every refund, cancellation, and address change for your one-tap approval. Intercom\'s approval behavior: not verified here, see its documentation.' },
-      { label: 'Setup and pricing:', detail: 'tResolv typically connects to Gmail and Shopify in under 10 minutes. tResolv plans are $49, $99, and $249+ per month with a 14-day free trial and no credit card required. Intercom setup time and pricing: not verified here, see its pricing page.' },
+      { label: 'Setup and pricing:', detail: 'tResolv is set up by connecting Shopify and Gmail. tResolv’s standard plans are $19 and $39 per month, with custom Scale pricing with a 14-day free trial and no credit card required. Intercom setup time and pricing: not verified here, see its pricing page.' },
     ],
   },
   whoFor: {
@@ -86,10 +86,10 @@ export const page = {
   faqs: [
     { q: 'Is Intercom a bad fit for Shopify brands?', a: 'Not necessarily, many businesses use Intercom successfully. The distinction here is scope: Intercom is a broad platform, tResolv is a focused Shopify support employee.' },
     { q: 'Can tResolv do live chat like Intercom?', a: 'tResolv includes a storefront chat widget that answers order, refund, and shipping questions with the same guardrails as email. Intercom\'s chat capabilities are not verified here; check its documentation before assuming feature parity.' },
-    { q: 'Which is easier to set up?', a: 'tResolv is designed for a fast, no-code setup connecting Gmail and Shopify, typically live within 10 minutes. Setup time for Intercom depends on your configuration, check current documentation for a direct comparison.' },
+    { q: 'Which is easier to set up?', a: 'tResolv is designed for a fast, no-code setup connecting Gmail and Shopify. Setup time for Intercom depends on your configuration, check current documentation for a direct comparison.' },
     { q: 'Do both keep financial actions under human approval?', a: 'tResolv always stages refunds, cancellations, and address changes for your one-tap approval. Check Intercom\'s current documentation for its approval workflow behavior.' },
     { q: 'What is the main difference between tResolv and Intercom?', a: 'Intercom is a broad AI-first customer service platform. tResolv is a focused AI employee for Shopify brands that works inside Gmail and stages every refund, cancellation, and address change for approval.' },
-    { q: 'How does tResolv pricing compare with Intercom?', a: 'tResolv plans are $49, $99, and $249+ per month with a 14-day free trial and no credit card required. Intercom pricing is not verified here; check its pricing page for current plans.' },
+    { q: 'How does tResolv pricing compare with Intercom?', a: 'tResolv’s standard plans are $19 and $39 per month, with custom Scale pricing with a 14-day free trial and no credit card required. Intercom pricing is not verified here; check its pricing page for current plans.' },
   ],
   relatedLinks: [
     { href: '/ai-customer-support-employee', label: 'AI Customer Support Employee' },

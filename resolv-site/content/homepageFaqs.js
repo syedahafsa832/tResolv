@@ -39,7 +39,7 @@ export const faqs = [
   },
   {
     q: 'How long does setup take?',
-    a: 'Most brands can complete setup in a few minutes: configure Gmail to forward selected support messages to their unique tResolv address, verify the address, connect Gmail send-only access, then activate forwarding. Shopify can be connected separately.',
+    a: 'To set up: configure Gmail to forward selected support messages to their unique tResolv address, verify the address, connect Gmail send-only access, then activate forwarding. Shopify can be connected separately.',
   },
   {
     q: 'Does tResolv ever execute financial actions automatically?',

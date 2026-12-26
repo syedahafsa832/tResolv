@@ -42,17 +42,18 @@ export function organizationSchema() {
  * does not claim the product itself is free.
  */
 export function pricingOffers() {
-  const amounts = tiers.map((t) => t.amount);
+  const listed = tiers.filter((t) => t.amount !== null); // Scale has no list price
+  const amounts = listed.map((t) => t.amount);
   return {
     '@type': 'AggregateOffer',
     priceCurrency: 'USD',
     lowPrice: String(Math.min(...amounts)),
     highPrice: String(Math.max(...amounts)),
-    offerCount: tiers.length,
+    offerCount: listed.length,
     url: absoluteUrl('/pricing'),
     description:
-      'Monthly plans starting at $49. 14-day free trial, no credit card required.',
-    offers: tiers.map((t) => ({
+      '14-day free trial, no credit card required.',
+    offers: listed.map((t) => ({
       '@type': 'Offer',
       name: `${t.tier} plan`,
       price: String(t.amount),
@@ -64,9 +65,6 @@ export function pricingOffers() {
         unitCode: 'MON',
       },
       url: absoluteUrl('/pricing'),
-      ...(t.per.includes('+')
-        ? { description: 'Starting price. Higher or custom conversation volume is quoted individually.' }
-        : {}),
     })),
   };
 }

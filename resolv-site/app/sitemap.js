@@ -37,6 +37,8 @@ export default function sitemap() {
     { url: absoluteUrl('/about'), changeFrequency: 'monthly', priority: 0.5 },
     { url: absoluteUrl('/contact'), changeFrequency: 'yearly', priority: 0.5 },
     { url: absoluteUrl('/faq'), changeFrequency: 'monthly', priority: 0.6 },
+    { url: absoluteUrl('/interview'), changeFrequency: 'monthly', priority: 0.7 },
+    { url: absoluteUrl('/refunds'), changeFrequency: 'yearly', priority: 0.3 },
     { url: absoluteUrl('/privacy'), changeFrequency: 'yearly', priority: 0.3 },
     { url: absoluteUrl('/terms'), changeFrequency: 'yearly', priority: 0.3 },
     { url: absoluteUrl('/security'), changeFrequency: 'yearly', priority: 0.3 },
