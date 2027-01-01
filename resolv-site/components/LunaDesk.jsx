@@ -1,3 +1,5 @@
+import { LunaEyes } from '@/components/LunaFigure';
+
 // Luna's original artwork inside one illustrated interview-desk scene, so the
 // character, desk and props share a single perspective and light source.
 export default function LunaDesk() {
@@ -31,6 +33,7 @@ export default function LunaDesk() {
 
       <g className="luna-body">
         <image href="/luna/luna-desk.png" x="130" y="72" width="300" height="229" />
+        <LunaEyes x="130" y="72" width="300" height="229" />
       </g>
 
       <ellipse cx="280" cy="420" rx="270" ry="14" fill="url(#ld-shadow)" />
